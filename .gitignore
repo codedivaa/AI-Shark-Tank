@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+.env
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Mac
+.DS_Store
+
+# Environment Files
+.env
+
+# Reports
+reports/
+
+# Logs
+*.log
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
